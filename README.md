@@ -29,7 +29,7 @@ I build enterprise, web, mobile and AI-powered applications, and lead the teams 
 | **Backend and data** | Node.js, Express, C#, VB.NET, .NET, SQL Server, MongoDB, REST APIs                                 |
 | **AI**               | OpenAI, Gemini and Groq APIs, retrieval-augmented generation, AI-assisted software delivery        |
 | **Mobile**           | Ionic, React Native                                                                                |
-| **Tools**            | Git, Azure DevOps, Playwright, AWS, Docker                                                         |
+| **Tools**            | Git, Azure DevOps, GitHub Actions, Docker, Playwright                                              |
 
 ---
 
