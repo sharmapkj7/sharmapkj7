@@ -5,7 +5,7 @@
 I build enterprise, web, mobile and AI-powered applications, and lead the teams that deliver them. I have **13+ years of experience**, **20+ projects** delivered and **50+ developers** mentored. I work at IndiaNIC Infotech in Ahmedabad, India.
 
 - 🏢 **Team Owner on Deltek Vantagepoint**, an ERP used by 2,400+ firms, where I also build Dela AI features
-- 🅰️ **Angular developer on ATOMM**, a product data platform rebuilt on Angular 22
+- 🅰️ **Angular developer on ATOMM**, a product data platform rebuilt on Angular 22, for my own client
 - 🤖 **Building AI products** with Next.js, OpenAI, Gemini and Groq
 
 **[Portfolio](https://pankajsharma-dev.in)** · **[Live demos](https://pankajsharma-dev.in/demo)** · **[LinkedIn](https://www.linkedin.com/in/pankaj7-sharma/)** · **[Contact](https://pankajsharma-dev.in/contact)**
@@ -42,12 +42,17 @@ I build enterprise, web, mobile and AI-powered applications, and lead the teams 
 
 ---
 
+### 🤝 Independent client work
+
+- **[ATOMM](https://pankajsharma-dev.in/portfolio/atomm-platform)** (2024 – Present), Angular Developer: the admin console of a product data and lifecycle management platform, rebuilt on Angular 22.
+
+---
+
 ### 💼 Client work at IndiaNIC Infotech
 
 | Project                                                                                                                | Role                              | Period         |
 | ---------------------------------------------------------------------------------------------------------------------- | --------------------------------- | -------------- |
 | **[Deltek Vantagepoint](https://pankajsharma-dev.in/portfolio/deltek-vantagepoint)**, enterprise ERP                   | Full Stack Developer & Team Owner | 2018 – Present |
-| **[ATOMM](https://pankajsharma-dev.in/portfolio/atomm-platform)**, product data and lifecycle management               | Angular Developer                 | 2024 – Present |
 | **Manna**, irrigation intelligence app                                                                                 | Ionic Developer                   | 2018           |
 | **Carepays**, healthcare web app                                                                                       | AngularJS Developer               | 2015 – 2017    |
 | **Yahoo Store**, 10+ e-commerce sites                                                                                  | Full Stack Developer              | 2013 – 2018    |
